@@ -1,6 +1,10 @@
 # TPV_metal_calculation
 
-This repository contains the Julia scripts used to calculate the data shown in Figures 2(a), 2(b), and 3 of the paper *Transverse thermophotovoltaics from nonreciprocal plasmon drag in metal*.
+This repository contains the Julia scripts used to calculate the data shown in Figures 2(a), 2(b), and 3 of the following paper.
+
+> D. He and G. Tang, [Transverse Thermophotovoltaics from Nonreciprocal Plasmon Drag in Metal](https://doi.org/10.1103/kl16-bw43), Phys. Rev. Lett. **136**, 176901 (2026).
+>
+> [Erratum](https://doi.org/10.1103/qq98-z7gq), Phys. Rev. Lett. **137**, 019901 (2026).
 
 ## Scripts by figure
 
